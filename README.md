@@ -1,0 +1,1 @@
+CNR app releases
